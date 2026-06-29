@@ -1,0 +1,8 @@
+---
+  - name: hello
+    hosts: localhost
+    tasks: 
+     - name: Copy JAR File
+       copy:
+         src: target/vanitha-1.0-SNAPSHOT.jar
+         dest: \home\cbitexam\vanitha-1.0-SNAPSHOT.jar
